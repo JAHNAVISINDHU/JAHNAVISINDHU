@@ -54,8 +54,8 @@ Outside code, I co-ordinate the **Abhinaya Club**, organize fashion shows and cu
 **MERN Stack Intern** @ AIM Technologies  
 Full-stack development using MongoDB, Express, React, Node.js
 
-**Deep Learning Research Intern** @ inoHouse / Aditya University  
-Transformer-based change detection in satellite imagery — published-level research work
+**Deep Learning Research Intern** @ InHouse / Aditya University  
+Research-level work on Transformer-based change detection in satellite imagery
 
 ---
 
