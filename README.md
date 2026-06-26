@@ -58,7 +58,16 @@ Full-stack development using MongoDB, Express, React, Node.js
 Research-level work on Transformer-based change detection in satellite imagery
 
 ---
+Git Hub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JAHNAVISINDHU&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAHNAVISINDHU&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JAHNAVISINDHU&theme=tokyonight&hide_border=true" height="160" />
+</p>
+---
 ## 🌟 Open to Opportunities
 
 I'm actively looking for:
