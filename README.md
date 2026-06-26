@@ -1,20 +1,3 @@
----
-
-
-
-  
-    
-  
-  
-    
-  
-  
-    
-  
-  
-
-
----
 
 ## 👩‍💻 About Me
 
@@ -76,26 +59,6 @@ Transformer-based change detection in satellite imagery — published-level rese
 
 ---
 
-## 📊 GitHub Stats
-
-
-  
-  
-
-
-
-  
-
-
----
-
-
-
-  
-
-
----
-
 ## 🌟 Open to Opportunities
 
 I'm actively looking for:
@@ -103,12 +66,7 @@ I'm actively looking for:
 - 🔬 **Research collaborations** in NLP, CV, or distributed systems
 - 🛠️ **Internships** where I can build real, impactful things
 
-📬 **Reach me:** [LinkedIn](https://linkedin.com/in/JAHNAVISINDHU) · [Email](mailto:jahnavisindhu@email.com)
+📬 **Reach me:** [LinkedIn](https://www.linkedin.com/in/jahnavi-sindhu-2b86a0290/) · [Email](mailto:jahnavisindhu673@email.com)
 
 ---
-
-
-  
-
-
 "The best way to predict the future is to build it."
